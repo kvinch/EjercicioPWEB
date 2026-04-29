@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Document</title>
+    <script src="/codigo.js" defer></script>
+    </head>
+<div class ="flex justify-between shadow-md m-4 px-3 py-3 items-center">
+    <div class ="text-2xl font-bold">
+    <span class="text-orange-400">Programación</span> Web
+    </div>
+    <div class ="flex gap-3 text-lg justify-center">
+        <a href="#" class ="hover:font-bold">Inicio</a>
+        <a href="/calculadora.html" class ="hover:font-bold">Clases</a>
+        <a href="#" class ="hover:font-bold">Contacto</a>
+    </div>
+
+    <div>
+        <button type="button" 
+        onclick ='holaMundo()'
+        class ="bg-orange-400 rounded-lg text-lg text-white p-3 hover:bg-orange-600">Ingresar</button>
+    </div>
+</div>
+<body id = "p1">
+<div class ="flex flex-col md:flex-row gap-6 justify-center">
+<div class = "bg-white">
+        <div class = "border-gray-400 border-2 border-separate m-12 my-15 w-13 rounded-xl justify-center items-center shadow-md max-w-sm p-8">
+        <!--Card-->
+        <span class =" bg-purple-300 rounded-xl shadow-sm
+        py-1 text-center text-purple-800 font-bold inline-block w-20
+        ">
+            2026-0</span>
+        <div class="font-bold mb-4 mt-3 text-3xl">Programación WEB</div>
+        <p>
+            Curso para que aprendas desarrollo de Frondend + Backend NO pierdas las clases que te vas a perder
+        </p>
+        <button type ="button" id ="demo"
+        onclick ='document.getElementById("demo").innerHTML = "Hola Javascript"'
+        
+        class = "bg-black text-white px-12 py-3 rounded-md mt-4 w-full">
+            Empezar ahora
+        </button>
+        </div>
+</div>
+<div class = "bg-white">
+        <div class = "border-gray-400 border-2 border-separate m-12 my-15 w-13 rounded-xl justify-center items-center shadow-md max-w-sm p-8">
+        <!--Card-->
+        <span class =" bg-purple-300 rounded-xl shadow-sm
+        py-1 text-center text-purple-800 font-bold inline-block w-20
+        ">
+            2026-0</span>
+        <div class="font-bold mb-4 mt-3 text-3xl">Programación WEB</div>
+        <p>
+            Curso para que aprendas desarrollo de Frondend + Backend NO pierdas las clases que te vas a perder
+        </p>
+        <button class = "bg-black text-white px-12 py-3 rounded-md mt-4 w-full">
+            Empezar ahora
+        </button>
+        </div>
+</div>
+
+<div id = "card" 
+class = "
+bg-white border-2  border-gray-400 rounded-xl max-w-sm p-8 m-12 my-15 w-13 transition-transform duration-100 ease-out
+">
+<span class =" bg-purple-300 rounded-xl shadow-sm
+        py-1 text-center text-purple-800 font-bold inline-block w-20
+        ">
+            2026-0</span>
+
+    <h2 class ="font-bold text-gray-800 text-lg">Baila, Gatito. Baila</h2>
+    <a href="https://giphy.com"></a>
+    <img src ="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExZmEzNXZqNjhhYmIxa2lyYzRvb3dxc3F1bjZnc3lwODgzc2NqZWxocSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/ILx3tjWgaP0cjUf0Wx/giphy.gif"></img>
+    <p class ="text-black">Gato con estilo</p>
+</div>
+
+</div>
+
+<button type ="button" class = "bg-blue-600 border-2 rounded-lg items-center text-white px-5 py-5 w-full"
+onclick ="ocultar()">
+    Ocultar Todo
+</button>
+
+</body>
+
+</html>
